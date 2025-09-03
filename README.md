@@ -1,4 +1,4 @@
-# 深度网页爬虫 (Deep Web Crawler)
+# 团队自用简要产品爬虫 (Deep Web Crawler)
 
 一个基于 Crawl4AI 的智能网页爬虫工具，团队自用，自动提取产品链接，下载图片，并将内容保存为 Markdown 格式。
 
