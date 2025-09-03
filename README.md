@@ -25,22 +25,27 @@ python --version
 
 如果未安装，请从 [Python 官网](https://www.python.org/downloads/) 下载并安装。
 
-### 2. 安装 Crawl4AI
+### 2. 安装依赖包
+
+#### 方法一：使用 requirements.txt（推荐）
 
 ```bash
-pip install crawl4ai
-```
+# 一键安装所有依赖
+pip install -r requirements.txt
 
-### 3. 安装 Playwright 浏览器
-
-```bash
+# 安装 Playwright 浏览器
 python -m playwright install
 ```
 
-### 4. 安装其他依赖
+#### 方法二：手动安装
 
 ```bash
+# 安装核心依赖
+pip install crawl4ai
 pip install aiohttp aiofiles
+
+# 安装 Playwright 浏览器
+python -m playwright install
 ```
 
 ## 🚀 使用方法
